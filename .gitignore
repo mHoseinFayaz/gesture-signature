@@ -1,0 +1,37 @@
+--# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Environments
+.venv/
+venv/
+env/
+
+# Local configuration / secrets
+.env
+.env.*
+
+# Data (keep original and generated datasets out of Git by default)
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Generated model weights and large artifacts
+models/*
+!models/.gitkeep
+*.h5
+*.keras
+*.pt
+*.pth
+*.ckpt
+
+# Notebook / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Optional local logs
+*.log

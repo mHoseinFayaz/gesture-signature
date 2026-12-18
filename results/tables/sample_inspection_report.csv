@@ -1,0 +1,2 @@
+file,rows,columns,unique_subjects,sensor_features_present,missing_cells,duplicate_rows,median_sampling_interval_seconds,estimated_sampling_frequency_hz,elapsed_duration_seconds
+D:\Project\gesture_signature_starter\data\raw\001\a.csv,1500,23,1,21,0,0,0.009996175765991211,100.03825697044864,34.47723889350891
